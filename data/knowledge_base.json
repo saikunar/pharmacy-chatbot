@@ -1,0 +1,32 @@
+{
+  "store_info": {
+    "name": "Sri Rama Medical Hall",
+    "timings": "Open every day from 8:00 AM to 10:00 PM, including Sundays and public holidays.",
+    "location": "Main Road, near bus stop.",
+    "delivery": "Home delivery available within 5 km, usually delivered in 30-45 minutes for orders above ₹200.",
+    "payment_methods": "Cash, UPI (GPay/PhonePe/Paytm), and card payments are accepted.",
+    "contact": "You can call the store directly or message here for order status."
+  },
+  "policies": {
+    "prescription_required": "Medicines like antibiotics, sleeping pills, and controlled substances require a valid doctor's prescription. Please upload or show your prescription at the counter or via delivery.",
+    "returns": "Medicines can be returned within 7 days only if unopened, unused, and with the original bill. Refrigerated items (like insulin) cannot be returned.",
+    "generic_alternatives": "We can suggest generic (salt-based) alternatives that cost less than branded medicines. Please ask the pharmacist to confirm before switching.",
+    "out_of_stock": "If a medicine is out of stock, we can order it and usually have it within 24 hours."
+  },
+  "common_products": [
+    {"name": "Paracetamol 500mg", "category": "Fever/Pain relief", "price_range": "₹10-30 per strip", "prescription_needed": false},
+    {"name": "Cough Syrup", "category": "Cold & Cough", "price_range": "₹60-150", "prescription_needed": false},
+    {"name": "Antibiotics (general)", "category": "Infection treatment", "price_range": "₹50-300", "prescription_needed": true},
+    {"name": "Blood Pressure medicines", "category": "Chronic care", "price_range": "₹80-400 per month", "prescription_needed": true},
+    {"name": "Diabetes medicines", "category": "Chronic care", "price_range": "₹100-500 per month", "prescription_needed": true},
+    {"name": "Vitamins & Supplements", "category": "Wellness", "price_range": "₹150-600", "prescription_needed": false},
+    {"name": "First Aid (bandages, antiseptic)", "category": "First Aid", "price_range": "₹20-100", "prescription_needed": false},
+    {"name": "Baby care products", "category": "Baby Care", "price_range": "₹50-400", "prescription_needed": false}
+  ],
+  "faqs": [
+    {"q": "Are you open now", "a": "We're open every day from 8:00 AM to 10:00 PM."},
+    {"q": "Do you deliver", "a": "Yes, we deliver within 5 km, usually in 30-45 minutes for orders above ₹200."},
+    {"q": "Do I need a prescription", "a": "Only for antibiotics, chronic-condition medicines, and controlled substances. Everyday medicines like Paracetamol don't need one."},
+    {"q": "Can I return medicine", "a": "Yes, within 7 days if unopened and unused, along with the original bill."}
+  ]
+}
